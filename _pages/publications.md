@@ -17,7 +17,7 @@ nav_order: 1
 
 Zhang W, Nejdl W, **Tang M**. _SAP-ViT: A Self-Attributing Patch Vision Transformer for Medical Image Classification._  arXiv 2026 https://arxiv.org/abs/2610.35593
 
-Zhang W, **Tang M**. _RegionFM: Interpretable Region-Based Brain MRI Classification Using Foundation Model Embeddings._  arXiv 2026 https://arxiv.org/abs/2607.16325
+Zhang W, **Tang M**. _RegionFM: Interpretable Region-Based Brain MRI Classification Using Foundation Model Embeddings._  arXiv 2026 https://arxiv.org/abs/2607.16325   MICCAI workshop on Mechanistic interpretability for Medical Foundation Models (MI4MedMF)
 
 Wei Z, Xun J, Yuesi Xi, **Tang M**. _CisTransCell: Single-Cell Perturbation Prediction via Gene Function, Regulatory Control, and Cellular Context._  arXiv 2026 https://arxiv.org/abs/2606.13713
 
@@ -25,7 +25,7 @@ Klamt T, Nejdl W, **Tang M**. _Decomposing the Generalization Gap in PROTAC Acti
 
 Blezinger A, Nejdl W, **Tang M**. _Investigating the Impact of Histopathological Foundation Models on Regressive Prediction of Homologous Recombination Deficiency._  arXiv 2026 https://doi.org/10.48550/arXiv.2602.00151
 
-Cofala T, Kalfar C, Xiao J, Schrader J, **Tang M**, Nejdl W. _medAI: Evaluating TxAgent's Therapeutic Agentic Reasoning._ Excellence Award in NeurIPS 2025 CURE-Bench Competition.
+Cofala T, Kalfar C, Xiao J, Schrader J, **Tang M**, Nejdl W. _medAI: Evaluating TxAgent's Therapeutic Agentic Reasoning._   Excellence award in NeurIPS 2025 CURE-Bench Competition.
 
 Rössner T, Balke J, **Tang M**. _FUSED: Cross-domain integration of foundation models for cancer drug response prediction._  bioRxiv 2025 https://doi.org/10.1101/2025.09.30.679434
 
