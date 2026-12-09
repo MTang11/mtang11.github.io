@@ -17,7 +17,7 @@ nav_order: 1
 
 Zhang W, Nejdl W, **Tang M**. _SAP-ViT: A Self-Attributing Patch Vision Transformer for Medical Image Classification._  arXiv 2026 https://arxiv.org/abs/2610.35593
 
-Zhang W, **Tang M**. _RegionFM: Interpretable Region-Based Brain MRI Classification Using Foundation Model Embeddings._  arXiv 2026 https://arxiv.org/abs/2607.16325   **MICCAI 2026 Workshop on Mechanistic Interpretability for Medical Foundation Models (MI4MedMF).**
+Zhang W, **Tang M**. _RegionFM: Interpretable Region-Based Brain MRI Classification Using Foundation Model Embeddings._  arXiv 2026 https://arxiv.org/abs/2607.16325   **MICCAI 2026 Workshop** on Mechanistic Interpretability for Medical Foundation Models (MI4MedMF).
 
 Wei Z, Xun J, Yuesi Xi, **Tang M**. _CisTransCell: Single-Cell Perturbation Prediction via Gene Function, Regulatory Control, and Cellular Context._  arXiv 2026 https://arxiv.org/abs/2606.13713
 
